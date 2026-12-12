@@ -1,0 +1,18 @@
+{
+  "name": "alcovia-engine",
+  "private": true,
+  "workspaces": [
+    "api",
+    "admin"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,admin -c blue,magenta \"npm run dev -w api\" \"npm run dev -w admin\"",
+    "build": "npm run build -w admin && npm run build -w api",
+    "start": "npm run start:prod -w api",
+    "test": "npm test -w api",
+    "lint": "npm run typecheck -w api && npm run typecheck -w admin"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  }
+}

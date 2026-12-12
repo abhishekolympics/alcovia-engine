@@ -1,8 +1,8 @@
 # Alcovia: Zero-Touch Student Onboarding Engine
 
-NestJS + MongoDB API, React admin, all providers mocked. Design and trade-offs: see the Loom walkthrough.
+NestJS + MongoDB API, React admin, all providers mocked.
 
-**Live demo:** _add hosted URL_ · **Walkthrough:** _add Loom link_
+**Live demo:** https://alcovia-engine.onrender.com · **Video (40 s):** https://drive.google.com/file/d/1-QQELGkUYzSLHwSNkQMfNLjJG5rhx_kq/view
 
 **Run** (Node 20+, Docker for MongoDB)
 ```bash
